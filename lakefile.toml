@@ -1,0 +1,10 @@
+name = "wowii418c"
+defaultTargets = ["Wowii418c"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.37.1"
+
+[[lean_lib]]
+name = "Wowii418c"
